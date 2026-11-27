@@ -3,7 +3,7 @@ shortLabel Primordial
 longLabel Primordial_RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/primordial.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -20,7 +20,7 @@ shortLabel EarlyPrimary
 longLabel EarlyPrimary_RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/early-primary.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -37,7 +37,7 @@ shortLabel Primary
 longLabel Primary_RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/primary.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -54,7 +54,7 @@ shortLabel Secondary
 longLabel Secondary_RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/secondary.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -71,7 +71,7 @@ shortLabel EarlyAntral
 longLabel EarlyAntral_RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/EAN2.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -88,7 +88,7 @@ shortLabel GV
 longLabel GV RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/GV.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
@@ -105,7 +105,7 @@ shortLabel MII
 longLabel MII RNA-seq
 bigDataUrl https://s3.eu-west-2.amazonaws.com/omicsltd.redgroup/bigWigs/MII.bigWig
 type bigWig 0 1000
-maxHeightPixels 100:30:10
+maxHeightPixels 100:32:16
 viewLimits 0:20
 viewLimitsMax 0:1000
 visibility full
